@@ -114279,5 +114279,110 @@
     },
     "url": "https://steamrip.com/am-i-nima-free-download/",
     "pending_review": true
+  },
+  {
+    "title": "Dumpster Gang (v1.0.0)",
+    "banner_url": "https://steamrip.com/wp-content/uploads/2026/12/dumpster-gang-portrait-steamrip.jpg",
+    "banner_status": "verified",
+    "banner_source": "steamrip",
+    "banner_match_title": "Dumpster Gang",
+    "banner_confidence": 1.0,
+    "system_requirements": {
+      "OS": "Windows 7",
+      "Processor": "Intel Core i5-4670K (4 * 3400) AMD FX-8350 (4 * 4000)",
+      "Memory": "8192 MB RAM",
+      "Graphics": "GeForce GTX 1050 (2048 MB) Radeon RX 550 (4096 MB)",
+      "DirectX": "Version 12",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Casual, Indie, Simulation",
+      "Developer": "Coyote House Games",
+      "Platform": "PC",
+      "Game Size": "865 MB",
+      "Released By": "Mr_GOLDBERG emu",
+      "Version": "Build 27058657 | Full Version",
+      "Pre-Installed Game": true
+    },
+    "url": "https://steamrip.com/dumpster-gang-free-download/",
+    "pending_review": true
+  },
+  {
+    "title": "SOMBRAS: negative frames",
+    "banner_url": "https://cdn2.steamgriddb.com/grid/bff42a71e73374964c160cefee1a3cea.jpg",
+    "banner_status": "verified",
+    "banner_source": "SteamGridDB",
+    "banner_match_title": "SOMBRAS: negative frames",
+    "banner_confidence": 1.0,
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "Intel Core i7-2700K or AMD FX-8350",
+      "Memory": "8 GB RAM",
+      "Graphics": "GPU supporting DirectX 12 with Shader Model 6.6 is mandatory",
+      "Storage": "25 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Simulation",
+      "Developer": "Maboroshi Artworks",
+      "Platform": "PC",
+      "Game Size": "2.8 GB",
+      "Released By": "RAZOR1911",
+      "Version": "Build 27118116 | Full Version",
+      "Pre-Installed Game": true
+    },
+    "url": "https://steamrip.com/sombras-negative-frames-free-download/",
+    "pending_review": true
+  },
+  {
+    "title": "Thief: The Dark Project Remastered",
+    "banner_url": "https://cdn2.steamgriddb.com/grid/7703de3826577efd144f0367e82f3103.jpg",
+    "banner_status": "verified",
+    "banner_source": "SteamGridDB",
+    "banner_match_title": "Thief: The Dark Project Remastered",
+    "banner_confidence": 1.0,
+    "system_requirements": {
+      "OS": "Windows 10 (64-bit required)",
+      "Processor": "Intel or AMD Dual-Core at 2.0 GHz",
+      "Memory": "2 GB RAM",
+      "Graphics": "GPU with DirectX 11 or Vulkan 1.1 support",
+      "Storage": "5 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure",
+      "Developer": "Nightdive Studios, Looking Glass Studios",
+      "Platform": "PC",
+      "Game Size": "6.14 GB",
+      "Released By": "RUNE emu",
+      "Version": "Build 27108750 | Full Version",
+      "Pre-Installed Game": true
+    },
+    "url": "https://steamrip.com/thief-the-dark-project-remastered-free-download/",
+    "pending_review": true
+  },
+  {
+    "title": "Reshine (Build 26976401)",
+    "banner_url": "https://cdn2.steamgriddb.com/grid/fffc9e0a62f07e67ff85803a8b5f30cf.png",
+    "banner_status": "verified",
+    "banner_source": "SteamGridDB",
+    "banner_match_title": "Reshine",
+    "banner_confidence": 1.0,
+    "system_requirements": {
+      "OS": "Windows 10 (64 bit)",
+      "Processor": "Quad Core Processor",
+      "Memory": "4 GB RAM",
+      "Graphics": "Any graphics card with DirectX 12 support",
+      "Storage": "7 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "Quite OK Games",
+      "Platform": "PC",
+      "Game Size": "4.9 GB",
+      "Released By": "TENOKE",
+      "Version": "Build 26976401 | Full Version",
+      "Pre-Installed Game": true
+    },
+    "url": "https://steamrip.com/reshine-free-download/",
+    "pending_review": true
   }
 ]
