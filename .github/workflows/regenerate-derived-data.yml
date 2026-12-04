@@ -16,9 +16,10 @@ name: Regenerate derived game data
 # `main`.
 #
 # No infinite loop: even though the auto-commit below can touch
-# steamrip_games_gameplay.json (one of the paths this workflow watches),
-# `[skip ci]` in the commit message tells GitHub to skip evaluating the
-# `paths:` filter entirely for that push, so it can't retrigger itself.
+# steamrip_games_gameplay.json (one of the paths this workflow watches), it is
+# pushed with the workflow's GITHUB_TOKEN, and GitHub never starts workflows
+# from such pushes. Don't add `[skip ci]` to the commit message: Cloudflare
+# Pages honors it too and would then skip deploying the regenerated files.
 
 on:
   push:
@@ -61,6 +62,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "Nothing changed — derived files were already up to date."
           else
-            git commit -m "Auto-regenerate derived game data [skip ci]"
+            git commit -m "Auto-regenerate derived game data"
             git push
           fi

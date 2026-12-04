@@ -6,7 +6,7 @@ The site is a Steam-like catalog + game detail experience (trailer video, screen
 
 ## Stack
 
-Plain static HTML/CSS/vanilla JS. No framework, no bundler, no `package.json`, no build step. Deployed via GitHub Pages (see `CNAME`). Edit files directly and open `index.html` / `game.html` / `admin.html` in a browser (or a simple static server) to see changes — nothing to compile.
+Plain static HTML/CSS/vanilla JS. No framework, no bundler, no `package.json`, no build step. Hosting is being moved from GitHub Pages to Cloudflare Pages (Git-connected to `adii83/wd-games`, deploys every push to `main`). The old domain `wdgames.store` was put on `clientHold` by its registrar (Hostinger) on 2026-12-04, so `CNAME` was removed and the site is temporarily served at `adii83.github.io/wd-games/`; paths must stay relative (no leading `/`) for that subfolder to work. Cloudflare Pages caps files at 25 MiB, so its build command deletes the two >25 MiB source files the site never fetches: `rm -f steamrip_games_gameplay.json steam_enrich_progress.json`. Cloudflare Pages also skips deploying any commit whose message contains `[skip ci]` — don't put it in the workflows' auto-commit messages. Edit files directly and open `index.html` / `game.html` / `admin.html` in a browser (or a simple static server) to see changes — nothing to compile.
 
 A few standalone Python scripts in the repo root (`fill_ps2_banners.py`, `fix_titles.py`, `minify_jsons.py`, `sort_ps2_by_romsfun_popular.py`, `update_steamrip_banners.py`, `update_pc_genres_from_steam.py`, `enrich_steam_data.py`, `split_gameplay_data.py`, `split_catalog_data.py`) are offline data-prep tools. They are not part of the served site and (with two exceptions, next paragraph) not run automatically — most are one-off/manual, run by hand against the JSON files.
 
@@ -33,7 +33,7 @@ js/feature-cart.js      shared cart/storage-picker state (localStorage) between 
 js/feature-cart-widget.js  shared floating "Game Terpilih" widget UI + copy-to-clipboard export, used by both pages
 js/filter-dropdown.js   shared custom dropdown controller (Kategori/HDD/Size headers) with full-page backdrop-blur when open
 js/admin.js            admin panel logic: GitHub API auth + read/write + "Cari dari Steam" auto-fill
-cloudflare-worker-steam-proxy.js  deployed separately (not served by GitHub Pages) — CORS proxy for js/admin.js's Steam lookup, see "Admin panel" below
+cloudflare-worker-steam-proxy.js  deployed separately (not served by the static site host) — CORS proxy for js/admin.js's Steam lookup, see "Admin panel" below
 assets/                logo, background, storage-icon images
 steamrip_games_updated.json   PC games data — source of truth, admin.html reads/writes this; NOT fetched live by the gallery/detail pages (see below)
 ps2.json                       PS2 games data — source of truth, admin.html reads/writes this; NOT fetched live by the gallery/detail pages (see below)
@@ -43,7 +43,6 @@ catalog/<hash>.json             one full entry (title/banner_url/system_requirem
 steamrip_games_gameplay.json  source-of-truth trailer/screenshots/description data, keyed by title — NOT fetched live (23MB); split_gameplay_data.py breaks it into gameplay/*.json
 gameplay/<hash>.json           one small file per Steam-matched title, fetched on demand (see "Data model")
 size_config.json               { "size_buffer_percentage": N } — global size buffer, admin-editable
-CNAME                            GitHub Pages custom domain
 .github/workflows/regenerate-derived-data.yml   auto-enriches gameplay data + regenerates *.lite.json/catalog/gameplay after a source-data push (see "Stack" above)
 ```
 
